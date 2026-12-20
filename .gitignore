@@ -1,0 +1,20 @@
+# Geheimnisse – niemals committen
+.env
+.env.meta
+client_secret*.json
+tokens/
+
+# Laufzeitdaten (enthalten Konto-IDs, Kommentare und Links)
+uploaded.json
+youtube_uploaded.json
+replied.json
+logs/
+
+# Videos und Python-Müll
+videos/
+*.mp4
+*.mov
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
